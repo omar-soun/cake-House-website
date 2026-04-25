@@ -1,0 +1,4 @@
+# Ignore test run artifacts
+artifacts/
+__pycache__/
+*.pyc
